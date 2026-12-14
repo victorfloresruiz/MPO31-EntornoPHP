@@ -1,3 +1,3 @@
 <?php
-header('Location: personatges/index.php');
+header('Location: inicio.php');
 exit;
